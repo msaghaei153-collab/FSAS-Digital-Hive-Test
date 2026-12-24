@@ -1,0 +1,15 @@
+{
+  "name": "FSAS Digital Hive — Supabase Test",
+  "short_name": "زنبورستان",
+  "start_url": "./index-test-supabase.html",
+  "display": "standalone",
+  "background_color": "#0B2016",
+  "theme_color": "#0B2016",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
