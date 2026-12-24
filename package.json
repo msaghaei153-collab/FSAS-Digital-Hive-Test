@@ -1,0 +1,10 @@
+{
+  "name": "fsas-digital-hive-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-app.mjs",
+    "build": "node scripts/build-test-site.mjs"
+  }
+}
